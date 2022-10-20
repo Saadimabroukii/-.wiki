@@ -1,0 +1,1 @@
+[الدول والحركات الاجتماعية](https://sociologie1234.blogspot.com/2022/09/blog-post_61.html)`
